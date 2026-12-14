@@ -4,7 +4,7 @@
     "notes": "HTML 복사 추가 — [이 설정으로 로그 저장] 옆 버튼, 글로 내보내기 HTML 형식 추가 등 · 저장 형식에 PDF 추가 · 예시 데이터 인장을 원본 썸네일로 되돌림 · 검사 엔진 자동 우회 — 고른 엔진이 응답하지 않거나 오류를 내면 다른 엔진으로 다시 검사하고 어떤 엔진으로 검사했는지 표시 (설정에서 끌 수 있음) · 코코포리아 캐릭터 이름 제외 — 코코포리아 방에서 검사할 때 그 방 캐릭터 이름(조사가 붙은 말 포함)을 오류로 잡지 않음 (설정에서 끌 수 있음) · 텍스트 대치 편집기 지원 (작업 중) — 네이버 밴드 글쓰기·댓글처럼 일반 입력칸이 아닌 편집기에서도 대치되게 고치는 중, 아직 일부 사이트에서는 대치되지 않음 · 텍스트 대치 허용 사이트 분리 — 맞춤법 허용 사이트와 따로 두고, 사이트 추가·모든 사이트 허용·해제를 대치 설정에서 바로 · 오류 수정 · ? 버튼 관련 디자인 수정, 설명문 수정",
     "zip": "https://raw.githubusercontent.com/HOTDOGGYDOGGY/CocofoTeacher-release/main/CocofoTeacher_v1.4.zip",
     "page": "https://github.com/HOTDOGGYDOGGY/CocofoTeacher-release",
-    "sig": "mUxTEAKf/2FMXbzmn/evuuhQLGFWSPueS3Xxwu5VdAus81DVXXYHQedykFQXLAGtDiadtagi/0DrzDGmuoIfWQ=="
+    "sig": "5npwo2YlTUIm2QFW4sdWjs/+vM0NrVeoevcezBYyBK8Kef9W01aQGSEoW+H/G/ypvEipX2NdxWB8MmgaK7sMxQ=="
   },
   "changelog": [
     {
